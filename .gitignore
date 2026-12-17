@@ -382,3 +382,8 @@ obj/
 !/gradle/wrapper/gradle-wrapper.jar
 
 # End of https://www.toptal.com/developers/gitignore/api/linux,android,androidstudio,jetbrains,windows,vim,git,notepadpp,java,kotlin
+
+target/
+*.iml
+.idea/
+.DS_Store
